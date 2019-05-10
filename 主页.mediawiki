@@ -1,3 +1,1 @@
-欢迎进入YTZ的GITHUB主页
-AKeyCode是YTZ于
-2019年4月10日在Github注册的GIT帐号
+<h2>欢迎进入YTZ的GITHUB主页</h2><b>这里是初始页面</b>AKeyCode是YTZ于<p>2019年4月10日在Github注册的GIT帐号
