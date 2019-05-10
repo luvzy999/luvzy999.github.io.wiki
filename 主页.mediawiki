@@ -1,0 +1,6 @@
+<DOC!TYPEhtml>
+<title>初始化</title>
+<h2><font color="#ff0033">欢迎进入YTZ的GITHUB主页</font></h2>
+<marquee><b>这里是初始页面</b></marquee>
+<article><font color="#53B312">AKeyCode是YTZ于<p>2019年4月10日在Github注册的GIT帐号</font></article>
+</html>
